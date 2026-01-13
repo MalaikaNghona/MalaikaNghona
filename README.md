@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Malaika Mpho Nghona</h1>
 <h3 align="center">An Aspiring Security Applications Engineer</h3>
 
-- 🔭 I’m currently working on **Personal task tracker**
+- 🔭 I’m currently working on **Collaborative Productivity Platform**
 
 - 🌱 I’m currently learning **How to code,test and deploy applications**
 
